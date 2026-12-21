@@ -1,16 +1,27 @@
-## Hi there 👋
+### Hi, I'm Bhavan Ram Satwik Nanduri 👋
 
-<!--
-**bhavan-ram-satwik-nanduri/bhavan-ram-satwik-nanduri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Health Data Scientist with a focus on **cancer care pathways, health inequalities and time series forecasting** using routinely collected NHS data.
 
-Here are some ideas to get you started:
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--2195--670X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-2195-670X)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### 🔬 Research areas
+- Inequities and delays in cancer care pathways
+- Interpretable machine learning for health from routine data
+- Health-service performance time-series forecasting
+- Transparent, reproducible research
+
+#### 📌 Featured project
+**[Deprivation, Cancer Type and Cancer Waiting Times in Scotland](https://github.com/bhavan-ram-satwik-nanduri/scotland-cancer-waiting-times)**
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25424910-1682D4)](https://doi.org/10.5281/zenodo.25424910)
+
+Analysis of drivers of delays in cancer treatment across NHS Scotland health boards (Public Health Scotland open data, 2012–2026). It employs variance decomposition, binomial regression with board-clustered errors, gradient boosting with SHAP, and forecasts assessed on a held-out test period. With the release I provide the code, a data snapshot and pinned environments to make every result reproducible.
+
+**MSc dissertation (University of Strathclyde, 2024):** forecasting 31-day and 62-day cancer waiting-time performance across all four nations of the UK using ARIMA, SARIMA, ETS, Prophet and LSTM models.
+
+#### 🛠️ Tools
+- **Statistics & ML:** statsmodels · scikit-learn · LightGBM · SHAP · Prophet · TensorFlow/Keras
+- **Programming:** Python · SQL · R
+- **Data & BI:** SQL Server · Azure · Power BI · Tableau
+- **Reproducibility:** Git · Jupyter · Zenodo
