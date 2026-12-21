@@ -18,10 +18,12 @@ Health Data Scientist with a focus on **cancer care pathways, health inequalitie
 
 Analysis of drivers of delays in cancer treatment across NHS Scotland health boards (Public Health Scotland open data, 2012–2026). It employs variance decomposition, binomial regression with board-clustered errors, gradient boosting with SHAP, and forecasts assessed on a held-out test period. With the release I provide the code, a data snapshot and pinned environments to make every result reproducible.
 
+**Interactive app:** [Scotland Cancer Waiting Times Explorer](https://scotland-cwt-explorer.streamlit.app) ([code](https://github.com/bhavan-ram-satwik-nanduri/scotland-cwt-explorer)) lets anyone explore performance by health board, cancer type and deprivation, with forecasts tested against a naive benchmark.
+
 **MSc dissertation (University of Strathclyde, 2024):** forecasting 31-day and 62-day cancer waiting-time performance across all four nations of the UK using ARIMA, SARIMA, ETS, Prophet and LSTM models.
 
 #### 🛠️ Tools
 - **Statistics & ML:** statsmodels · scikit-learn · LightGBM · SHAP · Prophet · TensorFlow/Keras
 - **Programming:** Python · SQL · R
-- **Data & BI:** SQL Server · Azure · Power BI · Tableau
+- **Data & BI:** SQL Server · Azure · Power BI · Tableau · Streamlit
 - **Reproducibility:** Git · Jupyter · Zenodo
