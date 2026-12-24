@@ -14,7 +14,7 @@ Health Data Scientist with a focus on **cancer care pathways, health inequalitie
 
 #### 📌 Featured project
 **[Deprivation, Cancer Type and Cancer Waiting Times in Scotland](https://github.com/bhavan-ram-satwik-nanduri/scotland-cancer-waiting-times)**
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25424910-1682D4)](https://doi.org/10.5281/zenodo.25424910)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25424909-1682D4)](https://doi.org/10.5281/zenodo.25424909)
 
 Analysis of drivers of delays in cancer treatment across NHS Scotland health boards (Public Health Scotland open data, 2012–2026). It employs variance decomposition, binomial regression with board-clustered errors, gradient boosting with SHAP, and forecasts assessed on a held-out test period. With the release I provide the code, a data snapshot and pinned environments to make every result reproducible.
 
